@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "namn": "Kalle Anka",
+    "epost": "kalle.anka@example.se",
+    "rum": "Grupprum A",
+    "start": "2026-12-15T10:00:00",
+    "langdTimmar": 2
+  },
+  {
+    "id": 2,
+    "namn": "Maja Nilsson",
+    "epost": "maja.nilsson@example.se",
+    "rum": "Grupprum B",
+    "start": "2026-12-15T13:00:00",
+    "langdTimmar": 4
+  },
+  {
+    "id": 3,
+    "namn": "Oskar Lind",
+    "epost": "oskar.lind@example.se",
+    "rum": "Grupprum A",
+    "start": "2026-12-16T09:00:00",
+    "langdTimmar": 1
+  }
+]
